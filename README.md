@@ -7,3 +7,5 @@
 5.agent使用
 6.上下文工程
 7.hard engneering学习
+8.agent构建
+9.知识库构建（rag和VCP）
